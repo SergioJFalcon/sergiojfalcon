@@ -48,21 +48,23 @@
 ### 📊 Weekly development breakdown ![GitHub last commit](https://img.shields.io/github/last-commit/sergiojfalcon/sergiojfalcon)
 
 ```txt
-Total Commits: 8 | Total Files Changed: 57
+Total Commits: 12 | Total Files Changed: 260
 ┌────────────┬──────────┬────────┐
 │   language │ Commit % │ File % │
 ├────────────┼──────────┼────────┤
-│     Vue.js │ 12.50%   │ 8.77%  │
+│ TypeScript │ 16.67%   │ 13.85% │
 ├────────────┼──────────┼────────┤
-│     Svelte │ 12.50%   │ 1.75%  │
+│     Svelte │ 16.67%   │ 3.46%  │
 ├────────────┼──────────┼────────┤
-│       Rust │ 12.50%   │ 14.04% │
+│         C# │ 8.33%    │ 1.92%  │
 ├────────────┼──────────┼────────┤
-│ TypeScript │ 12.50%   │ 17.54% │
+│ JavaScript │ 8.33%    │ 1.54%  │
 ├────────────┼──────────┼────────┤
-│         C# │ 12.50%   │ 49.12% │
+│       Rust │ 8.33%    │ 41.54% │
 ├────────────┼──────────┼────────┤
-│      Other │ 37.50%   │ 8.77%  │
+│     Vue.js │ 8.33%    │ 1.54%  │
+├────────────┼──────────┼────────┤
+│      Other │ 33.33%   │ 36.15% │
 └────────────┴──────────┴────────┘
 ```
 
