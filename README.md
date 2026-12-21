@@ -48,13 +48,13 @@
 ### 📊 Weekly development breakdown ![GitHub last commit](https://img.shields.io/github/last-commit/sergiojfalcon/sergiojfalcon)
 
 ```txt
-Total Commits: 6 | Total Files Changed: 70
+Total Commits: 6 | Total Files Changed: 62
 ┌──────────┬──────────┬────────┐
 │ language │ Commit % │ File % │
 ├──────────┼──────────┼────────┤
-│     Rust │ 33.33%   │ 64.29% │
+│     Rust │ 33.33%   │ 70.97% │
 ├──────────┼──────────┼────────┤
-│    Other │ 66.67%   │ 35.71% │
+│    Other │ 66.67%   │ 29.03% │
 └──────────┴──────────┴────────┘
 ```
 
