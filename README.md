@@ -48,14 +48,18 @@
 ### 📊 Weekly development breakdown ![GitHub last commit](https://img.shields.io/github/last-commit/sergiojfalcon/sergiojfalcon)
 
 ```txt
-Total Commits: 5 | Total Files Changed: 54
-┌──────────┬──────────┬────────┐
-│ language │ Commit % │ File % │
-├──────────┼──────────┼────────┤
-│     Rust │ 40.00%   │ 75.93% │
-├──────────┼──────────┼────────┤
-│    Other │ 60.00%   │ 24.07% │
-└──────────┴──────────┴────────┘
+Total Commits: 7 | Total Files Changed: 413
+┌────────────┬──────────┬────────┐
+│   language │ Commit % │ File % │
+├────────────┼──────────┼────────┤
+│       Rust │ 28.57%   │ 30.27% │
+├────────────┼──────────┼────────┤
+│     Svelte │ 14.29%   │ 5.33%  │
+├────────────┼──────────┼────────┤
+│ TypeScript │ 14.29%   │ 6.78%  │
+├────────────┼──────────┼────────┤
+│      Other │ 42.86%   │ 57.63% │
+└────────────┴──────────┴────────┘
 ```
 
 ## Social Media
